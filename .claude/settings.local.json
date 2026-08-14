@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan *)",
+      "Bash(python -c ' *)",
+      "Bash(rm -f app/Http/Controllers/Admin/QrController.php)",
+      "Bash(rm -rf resources/views/admin/qr)",
+      "Bash(rm -f public/js/html5-qrcode.min.js)"
+    ]
+  }
+}
